@@ -1,16 +1,22 @@
-## Hi there 👋
+# Charu Rajput | Senior DevOps Engineer
 
-<!--
-**charu777/charu777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and automate cloud infrastructure, with a focus on reliability, security and cost.
 
-Here are some ideas to get you started:
+### 🛠 Tech stack
+- **Cloud:** AWS
+- **Containers:** Docker, Kubernetes, Helm
+- **IaC:** Terraform, Ansible
+- **CI/CD:** GitHub Actions, Jenkins, Argo CD
+- **Observability:** Prometheus, Grafana, CloudWatch
+- **Scripting:** Bash, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 Impact 
+- Cut deployment time from 45 minutes to 10 minutes by automating releases with Jenkins
+- Reduced cloud costs by 20% through removing idle resources and right-sizing EC2 instances
+- Improved uptime to 99.9% with Prometheus alerts, health checks and auto scaling
+
+### 📌 Featured work
+- [Repo name](link): problem, solution, result
+
+### 📫 Contact
+[LinkedIn](link) · email
